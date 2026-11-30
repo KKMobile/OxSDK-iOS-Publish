@@ -9,7 +9,7 @@
 Pod::Spec.new do |spec|
 
     spec.name         = "OxSdkCore"#SDK名称
-    spec.version      = "5.5-PR-OpConfig-202611231900"#版本号
+    spec.version      = "5.5-PR-OpConfig-202611301300"#版本号
     spec.summary      = "OxAdSdk for game applications."#概要
     #描述  （描述一定要比概要多一些,不然会有警告!）
     spec.description  = <<-DESC
@@ -29,7 +29,8 @@ Pod::Spec.new do |spec|
     spec.resource_bundles = {'OxSdkCore' => ['ResBundle/PrivacyInfo.xcprivacy']}
   
     spec.ios.vendored_frameworks = 'Frameworks/OxSdkCore.framework'
-
+    spec.weak_frameworks = 'AdServices'
+    
     spec.frameworks = 'UIKit'
     spec.dependency 'PureLayout'
     spec.dependency 'AppLovinSDK', '13.2.0'
