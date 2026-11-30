@@ -1,0 +1,4 @@
+// Apply only to CocoaPods lint/push builds through XCODE_XCCONFIG_FILE.
+// Xcode's current iOS Simulator SDK requires iOS 15 or later, including
+// dependency targets and resource bundles generated from older podspecs.
+IPHONEOS_DEPLOYMENT_TARGET = 15.0
