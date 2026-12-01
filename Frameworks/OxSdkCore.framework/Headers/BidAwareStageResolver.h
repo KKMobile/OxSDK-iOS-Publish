@@ -42,5 +42,15 @@ typedef void (^TaskExecutor)(NSArray<OxRunnableTask *> *, id<OxTaskCallback>);
        isValid:(BOOL (^)(void))isValid
 onStageSettled:(void (^)(StageResult *))settled
 onStageFinished:(void (^)(StageResult *))finished;
+
+/// Controller 持有本层取消句柄，destroy 时取消尚未触发的 bid 超时。
++ (void)execute:(NSArray<OxRunnableTask *> *)tasks
+  floorRevenue:(double)floorRevenue
+    controller:(nullable BaseTaskController *)controller
+      executor:(TaskExecutor)executor
+      callback:(id<OxTaskCallback>)callback
+       isValid:(BOOL (^)(void))isValid
+onStageSettled:(void (^)(StageResult *))settled
+onStageFinished:(void (^)(StageResult *))finished;
 @end
 NS_ASSUME_NONNULL_END

@@ -41,12 +41,19 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)complete;
 @end
 
+/// iOS 对应 Android controller scheduler 的取消生命周期。
+@protocol OxBidResolution <NSObject>
+- (void)cancelBidTimeout;
+@end
+
 @interface BaseTaskController : NSObject
-@property (nonatomic, readonly) BOOL destroyed;
+@property (atomic, readonly) BOOL destroyed;
 
 - (instancetype)initWithMaxConcurrent:(NSInteger)maxConcurrent;
 - (void)executeTasks:(NSArray<OxRunnableTask *> *)tasks callback:(id<OxTaskCallback>)callback;
 - (void)executeRawTasks:(NSArray<OxRunnableTask *> *)tasks callback:(id<OxTaskCallback>)callback;
+- (BOOL)registerBidResolution:(id<OxBidResolution>)resolution;
+- (void)unregisterBidResolution:(id<OxBidResolution>)resolution;
 - (void)destroy;
 
 @end

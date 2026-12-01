@@ -19,15 +19,15 @@ extern NSString * const OxAdConfigKeyDynamicConfigVersion;
 extern NSString * const OxAdConfigMemoryCacheKey;
 extern NSInteger const OxAdConfigCurrentVersion;
 extern NSString * const OxAdConfigAssetsFileName;
-extern NSString * const OxAdConfigAssetsReviewFileName;
+extern NSString * const OxAdConfigAssetsSchemeFileName;
 
 // Config source
 extern NSString * const OxAdConfigSourceMemory;
-extern NSString * const OxAdConfigSourceMemoryReview;
+extern NSString * const OxAdConfigSourceMemoryScheme;
 extern NSString * const OxAdConfigSourceRemote;
 extern NSString * const OxAdConfigSourceSP;
 extern NSString * const OxAdConfigSourceAssets;
-extern NSString * const OxAdConfigSourceAssetsReview;
+extern NSString * const OxAdConfigSourceAssetsScheme;
 
 // JSON keys
 extern NSString * const OxAdConfigKeyDefault;

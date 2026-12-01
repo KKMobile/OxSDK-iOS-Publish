@@ -192,8 +192,6 @@
 #import "RewardedInternalAdDelegate.h"
 #import "AdEventDelegateHelper.h"
 #import "AdLTVTracker.h"
-#import "AdRestrictManager.h"
-#import "AdRestrictModel.h"
 #import "AppUtils.h"
 #import "ApsAdManager.h"
 #import "ApsBannerAdManager.h"

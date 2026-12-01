@@ -9,7 +9,7 @@
 #import "AdEventDelegate.h"
 #import "OxAdSdkInitOptions.h"
 
-#define OXSDK_VERSION @"5.5-PR-OpConfig-202611301300"
+#define OXSDK_VERSION @"2.0.0.0-RC01-202612012000"
 
 NS_ASSUME_NONNULL_BEGIN
 

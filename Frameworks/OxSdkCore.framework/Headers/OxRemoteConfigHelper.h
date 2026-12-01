@@ -105,7 +105,7 @@ NS_ASSUME_NONNULL_BEGIN
 + (NSString *)getOxSdkConfig;
 
 /// 审核态：Remote Config AS_Scheme == "1" 为审核期
-+ (BOOL)isAdSdkReviewing;
++ (BOOL)isAdSdkScheme;
 
 + (NSString *)getString:(NSString *)key defaultValue:(NSString *)defaultValue;
 + (double)getDouble:(NSString *)key defaultValue:(double)defaultValue;

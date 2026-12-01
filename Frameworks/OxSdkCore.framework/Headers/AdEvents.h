@@ -108,7 +108,7 @@ typedef NS_ENUM(NSInteger, OxAnalyticsProvider) {
 };
 
 
-//Basic
+// Event names：等级分类由 AdEventUtil.trackAdEventByKey 统一控制。
 static NSString * const EVENT_TOP10 = @"AdLTV_OneDay_Top10Percent";
 static NSString * const EVENT_TOP20 = @"AdLTV_OneDay_Top20Percent";
 static NSString * const EVENT_TOP30 = @"AdLTV_OneDay_Top30Percent";
@@ -179,6 +179,13 @@ static NSString * const EVENT_AD_USER_VALUE_SEGMENT = @"Ad_User_Value_Segment";
 static NSString * const EVENT_AD_USER_VALUE_NO_SEGMENT = @"Ad_User_Value_No_Segment";
 static NSString * const EVENT_AD_SET_SEGMENT = @"Ad_Set_Segment";
 
+// Android 5a4032753 对齐：收入为 REQUIRED；用户分群、配置错误和屏幕事件为 BASIC。
+static NSString * const EVENT_TOTAL_ADS_REVENUE_M = @"Total_Ads_Revenue_m";
+static NSString * const EVENT_TOTAL_ADS_REVENUE_N = @"Total_Ads_Revenue_n";
+static NSString * const EVENT_AD_USER_VALUE_HIT = @"Ad_User_Value_Hit";
+static NSString * const EVENT_PARSE_CONFIG_ERROR = @"Parse_Config_Error";
+static NSString * const EVENT_SCREEN_ENTER = @"Screen_Enter";
+static NSString * const EVENT_SCREEN_EXIT = @"Screen_Exit";
 
 // Param keys
 static NSString * const PARAM_AD_UNIT_ID = @"AdUnitId";
@@ -249,7 +256,7 @@ static NSString * const PARAM_DEFAULT_CONFIG_VERSION = @"defaultConfigVersion";
 static NSString * const PARAM_SEGMENT_CONFIG_VERSION = @"segmentConfigVersion";
 static NSString * const PARAM_REMOTE_CONFIG_VERSION = @"remoteConfigVersion";
 static NSString * const PARAM_CONFIG_CHANGE_REASON = @"configChangeReason";
-static NSString * const PARAM_IS_REVIEWING = @"isReviewing";
+static NSString * const PARAM_IS_SCHEME = @"isScheme";
 static NSString * const PARAM_TRIGGER_RULE_TYPE = @"triggerRuleType";
 static NSString * const PARAM_KEY_IS_SUCCESS = @"isSuccess";
 static NSString * const PARAM_MEDIATION = @"Mediation";
@@ -358,7 +365,7 @@ static NSString * const OX_MAG_REMOTECONFIGCHANGE = @"OxRemoteConfigChange";
 static NSString * const OX_MAX_EXTRA_PARAMETER_KEY = @"jC7Fp";
 
 #pragma mark - GDPR
-// Sdk
+// MEDIATION
 static NSString * const EVENT_ADSDK_GET_IS_SUBJECT_TO_GDPR = @"adsdk_get_is_subject_to_gdpr";
 static NSString * const EVENT_ADSDK_GDPR_BEGIN_INIT = @"adsdk_gdpr_begin_init";
 static NSString * const EVENT_ADSDK_GDPR_END_INIT = @"adsdk_gdpr_end_init";

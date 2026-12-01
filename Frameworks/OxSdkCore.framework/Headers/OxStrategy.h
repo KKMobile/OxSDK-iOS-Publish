@@ -29,6 +29,11 @@ typedef NS_ENUM(NSInteger, OxStrategyLoadType) {
                       loadAdAction:(dispatch_block_t)loadAdAction
                            isReady:(BOOL)isReady;
 
+/// 与 Android tryScheduleFailureReload 对齐：只有实际安排重试才返回 YES。
+- (BOOL)tryScheduleFailureReload:(nullable AdHelperConfigManager *)configManager
+                     isNotMaxAd:(BOOL)isNotMaxAd
+                   loadAdAction:(dispatch_block_t)loadAdAction;
+
 /// YES 表示已安排失败重试；NO 表示本次失败应结束加载，不再等待重试。
 - (BOOL)scheduleLoadFailureRetryWithConfigManager:(nullable AdHelperConfigManager *)configManager
                                      isNotMaxAd:(BOOL)isNotMaxAd

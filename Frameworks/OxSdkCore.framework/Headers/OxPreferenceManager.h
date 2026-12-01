@@ -16,7 +16,6 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic) int gameLevel;
 @property (nonatomic) int gamePlayMinutes;
 @property (nonatomic) int gamePayCounts;
-@property (nonatomic, copy, nullable) NSString *adRestrictConfig;
 @property (nonatomic, readonly) int sessionCount;
 
 - (void)initialize;

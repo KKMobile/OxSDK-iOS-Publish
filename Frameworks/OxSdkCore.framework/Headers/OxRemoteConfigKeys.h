@@ -179,6 +179,6 @@ extern NSString* const OX_CONFIG_ADSDK;
  * 审核态开关：
  * 1 = 审核期，2 = 非审核期。
  */
-extern NSString* const OX_CONFIG_ADSDK_REVIEWING;
+extern NSString* const OX_CONFIG_ADSDK_SCHEME;
 
 NS_ASSUME_NONNULL_END

@@ -65,7 +65,7 @@ NS_ASSUME_NONNULL_BEGIN
                                         remoteVersion:(nullable NSString *)remoteVersion
                                         configSource:(nullable NSString *)configSource
                                         changeReason:(nullable NSString *)changeReason
-                                         isReviewing:(BOOL)isReviewing
+                                            isScheme:(BOOL)isScheme
                                     triggerRuleType:(nullable NSString *)triggerRuleType;
 + (void)trackAdjustAttributionStateEvent:(NSString *)state
                                   source:(NSString *)source
