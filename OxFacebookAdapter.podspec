@@ -35,8 +35,8 @@ Pod::Spec.new do |spec|
     spec.dependency 'GoogleMobileAdsMediationFacebook', "6.22.0.0"
 
     spec.dependency 'OxSdkCore',
-            '>= 2.0.0',
-            '< 10.0'
+                '>= 2.0.0.0-RC01',
+                '< 3.0'
 
 
 end
