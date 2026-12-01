@@ -31,7 +31,7 @@ Pod::Spec.new do |spec|
     spec.dependency 'OxAPSAdapter', '5.2.0.0'
     spec.dependency 'OxBidMachineAdapter', '3.7.1.1'
     spec.dependency 'OxChartboostAdapter', '9.13.0.1'
-    spec.dependency 'OxFacebookAdapter', '6.22.0.6'
+    spec.dependency 'OxFacebookAdapter', '6.22.0.7'
     spec.dependency 'OxFyberAdapter', '8.4.2.0.1'
     spec.dependency 'OxInmobiAdapter', '11.4.1.3'
     spec.dependency 'OxIronSourceAdapter', '9.2.0.0.3'
@@ -42,7 +42,7 @@ Pod::Spec.new do |spec|
     #spec.dependency 'OxMyTargetAdapter', '5.21.9.0'
     spec.dependency 'OxOguryAdapter', '5.2.3.1'
     
-    spec.dependency 'OxPangleAdapter', '8.1.1.1.5'
+    spec.dependency 'OxPangleAdapter', '8.1.1.1.6'
     spec.dependency 'OxPubmaticAdapter', '4.5.0.1'
     spec.dependency 'OxSmaatoAdapter', '22.9.3.0'
     spec.dependency 'OxUnityAdsAdapter', '4.17.0.0'

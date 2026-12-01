@@ -9,7 +9,7 @@
 Pod::Spec.new do |spec|
 
     spec.name         = "OxPangleAdapter"#SDK名称
-    spec.version      = "8.1.1.1.5"#版本号
+    spec.version      = "8.1.1.1.6"#版本号
     spec.summary      = "OxAdSdk for Pangle applications."#概要
     #描述  （描述一定要比概要多一些,不然会有警告!）
     spec.description  = <<-DESC
@@ -34,7 +34,7 @@ Pod::Spec.new do |spec|
     spec.dependency 'GoogleMobileAdsMediationPangle', "8.1.1.1.0"
 
     spec.dependency 'OxSdkCore',
-            '>= 5.5-PR-OpConfig-202611231900',
+            '>= 2.0.0',
             '< 10.0'
 
 end
