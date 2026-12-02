@@ -31,6 +31,9 @@ NS_ASSUME_NONNULL_BEGIN
 + (double)memoryUsage;
 // 可用内存
 + (double)getAvailableMemory;
+// App/设备可用内存；getAvailableMemory 取二者较小值。
++ (double)getAppAvailableMemory;
++ (double)getDeviceAvailableMemory;
 
 + (NSString *)getDeviceModel;
 + (NSString *)getSystemVersion;

@@ -30,9 +30,9 @@ NS_ASSUME_NONNULL_BEGIN
 - (ConfigMerger *)configMerger;
 - (NSString *)resolvedTopLevelConfigVersion;
 - (NSString *)resolvedConfigSource;
-/// 当前运行态用于合并的 default 版本：正常态优先远程，否则本地；审核态固定取本地审核配置版本。
+/// 当前运行态用于合并的 default 版本：优先远程，否则本地。
 - (NSString *)resolvedDefaultConfigVersion;
-/// 当前可见的远端配置版本；无远程配置或审核态时返回空串。
+/// 当前可见的远端配置版本；无远程配置时返回空串。
 - (NSString *)resolvedRemoteConfigVersion;
 - (NSArray<ConfigSegment *> *)allSegments;
 - (NSArray<ConfigSegment *> *)localSegments;
@@ -43,7 +43,7 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)updateConfig:(NSString *)newJson;
 - (OxAdConfigCacheInfo *)cacheInfo;
 - (void)releaseCache;
-/// Remote Config 拉取完成后统一失效，下次重新按当前审核态/线上态重建。
+/// Remote Config 拉取完成后统一失效，下次重新构建。
 - (void)invalidateAllCaches;
 
 - (nullable AdConfig *)loadConfigWithThreeLevelCache:(nullable NSString *)assetsFileName stageListener:(nullable id<LoadStageListener>)stageListener;

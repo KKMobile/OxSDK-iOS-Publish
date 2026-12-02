@@ -76,6 +76,8 @@ NS_ASSUME_NONNULL_BEGIN
 - (OxPlacementParams *)oxPlacementParams;
 - (BOOL)isOpenDynamic;
 - (BOOL)isOpenPostBidding;
+/// 当前加载模式的 ID 配置，供 Ad_Load_Mode 分段上报。
+- (NSString *)getLoadModeIdsInfo;
 - (nullable OxAd *)createOxAdWithAdFormat:(NSString *)adFormat idConfig:(IdConfig *)idConfig;
 - (void)onBackOxAd:(OxAd *)ad;
 - (void)setReturnFlag:(BOOL)isReturn;

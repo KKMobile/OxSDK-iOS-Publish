@@ -65,7 +65,6 @@ NS_ASSUME_NONNULL_BEGIN
                                         remoteVersion:(nullable NSString *)remoteVersion
                                         configSource:(nullable NSString *)configSource
                                         changeReason:(nullable NSString *)changeReason
-                                            isScheme:(BOOL)isScheme
                                     triggerRuleType:(nullable NSString *)triggerRuleType;
 + (void)trackAdjustAttributionStateEvent:(NSString *)state
                                   source:(NSString *)source
@@ -122,6 +121,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 + (void)trackAdCloseDestroyEventTest:(NSString *)adUnitId;
 
++ (void)trackAdLoadModeEvent:(OxPlacementParams *)params mode:(NSString *)mode ids:(NSString *)ids;
 + (void)trackAdRequestEvent:(OxPlacementParams *)parmas;
 + (void)trackSkipAdRequestEvent:(OxPlacementParams *)params;
 + (void)trackAdLoadedEvent:(OxPlacementParams *)parmas adParams:(OxAdParams *)adParams;

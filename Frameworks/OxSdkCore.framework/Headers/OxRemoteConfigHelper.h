@@ -98,14 +98,14 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// 是否达到内存限制
 /// - Parameter adFormat: 达到内存限制的广告格式
+/// 按格式读取内存阈值（MiB）；缺省或负数关闭限制。
++ (BOOL)isFormatMemoryLimitReached:(NSString *)adFormat;
 + (BOOL)isMemoryLimitReached:(NSString *)adFormat;
 
 + (NSArray*)getKeywords;
 
 + (NSString *)getOxSdkConfig;
 
-/// 审核态：Remote Config AS_Scheme == "1" 为审核期
-+ (BOOL)isAdSdkScheme;
 
 + (NSString *)getString:(NSString *)key defaultValue:(NSString *)defaultValue;
 + (double)getDouble:(NSString *)key defaultValue:(double)defaultValue;

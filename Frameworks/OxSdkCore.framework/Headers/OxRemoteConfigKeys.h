@@ -164,6 +164,10 @@ extern NSString* const OX_CONFIG_ADSDK_MEMORY_LIMIT_INTER;
  * 应用剩余可用内存低于该阈值时，不再展示 Rewarded 广告。
  */
 extern NSString* const OX_CONFIG_ADSDK_MEMORY_LIMIT_REWARDED;
+/// Native 可用内存阈值（MiB）；缺省或负数关闭限制。
+extern NSString * const OX_CONFIG_ADSDK_MEMORY_LIMIT_NATIVE;
+/// 开屏可用内存阈值（MiB）；缺省或负数关闭限制。
+extern NSString * const OX_CONFIG_ADSDK_MEMORY_LIMIT_OPENADS;
 
 /**
  * GDPR 工具。
@@ -174,11 +178,5 @@ extern NSString* const OX_CONFIG_ADSDK_GEO_CONSENT;
 
 /// OPConfig JSON from Firebase Remote Config
 extern NSString* const OX_CONFIG_ADSDK;
-
-/**
- * 审核态开关：
- * 1 = 审核期，2 = 非审核期。
- */
-extern NSString* const OX_CONFIG_ADSDK_SCHEME;
 
 NS_ASSUME_NONNULL_END

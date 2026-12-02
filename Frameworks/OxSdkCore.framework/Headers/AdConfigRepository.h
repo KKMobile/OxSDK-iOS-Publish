@@ -37,7 +37,7 @@ NS_ASSUME_NONNULL_BEGIN
 - (BOOL)hasRemoteSegments;
 - (AdConfig * _Nullable)mergeWithSegment:(AdConfig *)defaultConfig segment:(nullable ConfigSegment *)segment;
 - (void)releaseRepository;
-/// Remote Config 拉取完成后统一失效缓存，供上层重新按当前审核态/线上态重建
+/// Remote Config 拉取完成后统一失效缓存，供上层重新重建
 - (void)invalidateAllCaches;
 @end
 

@@ -56,6 +56,10 @@ typedef NS_ENUM(NSInteger, OxStrategyLoadType) {
                  adIsReady:(BOOL)adIsReady
                   listener:(nullable id<AdDelegate>)listener
         adInternalListener:(nullable id<AdInternalListener>)adInternalListener;
+/// 格式阈值、广告位阈值任一个命中就限制；不产生事件或回调。
+- (BOOL)isMemoryLimited:(OxPlacementParams *)placementParams;
+/// 内嵌广告使用：仅上报内存限制，不触发展示失败回调。
+- (BOOL)trackMemoryLimitIfReached:(OxPlacementParams *)placementParams;
 - (BOOL)isShowAllowed:(OxPlacementParams *)placementParams;
 - (void)populateShowFrequencyInfo:(OxPlacementParams *)placementParams;
 - (void)recordAdClosed;
